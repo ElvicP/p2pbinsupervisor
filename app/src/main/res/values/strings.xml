@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">P2P Binance Supervisor</string>
+    <string name="settings_title">Configuración</string>
+    <string name="monitoring_title">Monitoreo USDT/VES</string>
+    <string name="current_price">Precio Actual</string>
+    <string name="price_change">Cambio</string>
+    <string name="last_update">Última Actualización</string>
+    <string name="start_monitoring">Iniciar Monitoreo</string>
+    <string name="stop_monitoring">Detener Monitoreo</string>
+    <string name="settings">Configuración</string>
+    <string name="monitoring_active">Monitoreo Activo</string>
+    <string name="monitoring_inactive">Monitoreo Inactivo</string>
+
+    <!-- Settings -->
+    <string name="check_interval_title">Intervalo de Consulta</string>
+    <string name="check_interval_summary">Cada %s minutos</string>
+    <string name="alert_threshold_title">Umbral de Alerta</string>
+    <string name="alert_threshold_summary">Alertar cuando el cambio supere %s%%</string>
+    <string name="sound_enabled_title">Sonido de Alerta</string>
+    <string name="sound_enabled_summary">Reproducir sonido al detectar movimientos</string>
+    <string name="vibration_enabled_title">Vibración</string>
+    <string name="vibration_enabled_summary">Vibrar al detectar movimientos</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">Alertas de Precio</string>
+    <string name="notification_channel_description">Notificaciones de movimientos bruscos de precio</string>
+    <string name="notification_title_sudden_increase">¡Precio en Alza!</string>
+    <string name="notification_title_sudden_decrease">¡Precio en Baja!</string>
+    <string name="notification_title_sustained_increase">Tendencia Alcista Sostenida</string>
+    <string name="notification_title_sustained_decrease">Tendencia Bajista Sostenida</string>
+    <string name="notification_message_sudden">USDT/VES cambió %s%% en %d minutos</string>
+    <string name="notification_message_sustained">USDT/VES ha %s un %s%% en los últimos %d minutos</string>
+    <string name="notification_price_info">Precio: %s VES</string>
+
+    <!-- Errors -->
+    <string name="error_network">Error de red. Verifica tu conexión.</string>
+    <string name="error_api">Error al consultar la API de Binance</string>
+    <string name="permission_required">Se requiere permiso para notificaciones</string>
+</resources>

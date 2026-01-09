@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory
+        android:title="Monitoreo">
+
+        <EditTextPreference
+            android:key="check_interval"
+            android:title="@string/check_interval_title"
+            android:summary="@string/check_interval_summary"
+            android:defaultValue="3"
+            android:inputType="number"
+            app:useSimpleSummaryProvider="true" />
+
+        <EditTextPreference
+            android:key="alert_threshold"
+            android:title="@string/alert_threshold_title"
+            android:summary="@string/alert_threshold_summary"
+            android:defaultValue="2.0"
+            android:inputType="numberDecimal"
+            app:useSimpleSummaryProvider="true" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="Notificaciones">
+
+        <SwitchPreferenceCompat
+            android:key="sound_enabled"
+            android:title="@string/sound_enabled_title"
+            android:summary="@string/sound_enabled_summary"
+            android:defaultValue="true" />
+
+        <SwitchPreferenceCompat
+            android:key="vibration_enabled"
+            android:title="@string/vibration_enabled_title"
+            android:summary="@string/vibration_enabled_summary"
+            android:defaultValue="true" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>
