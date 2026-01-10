@@ -16,7 +16,7 @@ class PriceMonitorWorker(
     params: WorkerParameters
 ) : CoroutineWorker(context, params) {
 
-    private val repository = PriceRepository()
+    private val repository = PriceRepository(context)
     private val priceAnalyzer = PriceAnalyzer(context)
     private val notificationHelper = NotificationHelper(context)
     private val settingsManager = SettingsManager(context)

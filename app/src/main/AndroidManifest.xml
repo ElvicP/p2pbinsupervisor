@@ -33,6 +33,11 @@
             android:label="@string/settings_title"
             android:parentActivityName=".ui.MainActivity" />
 
+        <activity
+            android:name=".ui.ChartsActivity"
+            android:label="Gráficos P2P"
+            android:parentActivityName=".ui.MainActivity" />
+
     </application>
 
 </manifest>

@@ -25,7 +25,7 @@ import java.util.Locale
 class MainActivity : AppCompatActivity() {
     private lateinit var binding: ActivityMainBinding
     private lateinit var settingsManager: SettingsManager
-    private val repository = PriceRepository()
+    private lateinit var repository: PriceRepository
     private val decimalFormat = DecimalFormat("#,##0.00")
     private val dateFormat = SimpleDateFormat("HH:mm:ss", Locale.getDefault())
 
@@ -39,6 +39,7 @@ class MainActivity : AppCompatActivity() {
         setContentView(binding.root)
 
         settingsManager = SettingsManager(this)
+        repository = PriceRepository(this)
 
         setupUI()
         checkPermissions()
@@ -53,6 +54,10 @@ class MainActivity : AppCompatActivity() {
 
         binding.settingsButton.setOnClickListener {
             startActivity(Intent(this, SettingsActivity::class.java))
+        }
+
+        binding.chartsButton.setOnClickListener {
+            startActivity(Intent(this, ChartsActivity::class.java))
         }
 
         binding.statusCard.setOnClickListener {
