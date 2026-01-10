@@ -24,3 +24,13 @@ build/
 local.properties
 proguard/
 *.log
+
+# Keystore files - NEVER commit these!
+*.keystore
+*.jks
+keystore.properties
+key.properties
+
+# Release builds
+*.aab
+release/
